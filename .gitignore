@@ -1,0 +1,20 @@
+# Build outputs
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Visual Studio / local user files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Local assistant/tool state
+.claude/
+
+# OS files
+Thumbs.db
+Desktop.ini
+
